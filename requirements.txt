@@ -1,0 +1,5 @@
+Django==6.0.3
+djangorestframework
+django-filter
+drf-spectacular
+psycopg2-binary
